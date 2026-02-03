@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dua Khurram | CS Student & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Dua Khurram</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-nav">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">DK</span>
+                <span class="logo-text">Dua<span class="accent">Khurram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fas fa-code"></i> Projects</a></li>
+                <li><a href="#skills" class="nav-link"><i class="fas fa-cogs"></i> Skills</a></li>
+                <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://www.linkedin.com/in/dua-khurram-04273a314/" target="_blank" class="linkedin-btn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles-container" id="particles"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge animate__animated animate__fadeIn">
+                        <span><i class="fas fa-code"></i> Web Developer</span>
+                    </div>
+                    <h1 class="hero-title animate__animated animate__fadeInUp">
+                        <span class="gradient-text">Dua Khurram</span>
+                    </h1>
+                    <h2 class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">
+                        Computer Science Student | Web Developer
+                    </h2>
+                    <p class="hero-description animate__animated animate__fadeInUp animate__delay-2s">
+                        Passionate Computer Science student specializing in modern web technologies, 
+                        dedicated to creating innovative digital solutions and enhancing user experiences 
+                        through clean code and thoughtful design.
+                    </p>
+                    <div class="hero-actions animate__animated animate__fadeInUp animate__delay-3s">
+                        <a href="#contact" class="btn btn-primary btn-glow">
+                            <i class="fas fa-paper-plane"></i> Get In Touch
+                        </a>
+                        <a href="#projects" class="btn btn-outline">
+                            <i class="fas fa-eye"></i> View Projects
+                        </a>
+                        <a href="#" class="btn-resume" id="downloadResume">
+                            <i class="fas fa-download"></i> Download Portfolio
+                        </a>
+                    </div>
+                    <div class="hero-stats animate__animated animate__fadeInUp animate__delay-4s">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="7">0</div>
+                            <div class="stat-label">Certifications</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="3">0</div>
+                            <div class="stat-label">Years Study</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="6">0</div>
+                            <div class="stat-label">Skills</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="visual-card animate__animated animate__fadeIn">
+                            <div class="profile-container">
+                                <div class="profile-image">
+                                    <div class="image-shape">
+                                        <div class="image-content">
+                                            <i class="fas fa-laptop-code"></i>
+                                        </div>
+                                    </div>
+                                    <div class="shape-decoration"></div>
+                                </div>
+                                <div class="profile-badge">
+                                    <i class="fas fa-graduation-cap"></i> CS Student & Web Developer
+                                </div>
+                            </div>
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Karachi, Pakistan</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <span>+92 331 3867897</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>duakhurramdk@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">01</span> About Me</h2>
+                <p class="section-subtitle">Computer Science Student & Web Developer</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>About Me</h3>
+                    <p>Dedicated Computer Science student with strong foundation in web development 
+                    and software engineering principles. Passionate about building responsive, 
+                    user-friendly applications and continuously expanding technical expertise 
+                    through hands-on projects and academic learning.</p>
+                    <div class="linkedin-card">
+                        <div class="linkedin-header">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>Computer Science Student</h4>
+                                <p class="current-status">
+                                    <i class="fas fa-graduation-cap"></i> Pursuing BS Computer Science at Ziauddin University
+                                </p>
+                                <a href="https://www.linkedin.com/in/dua-khurram-04273a314/" target="_blank" class="linkedin-link">
+                                    Connect on LinkedIn
+                                </a>
+                            </div>
+                        </div>
+                        <div class="linkedin-stats">
+                            <div class="linkedin-stat">
+                                <i class="fas fa-code"></i>
+                                <span>Web Development</span>
+                            </div>
+                            <div class="linkedin-stat">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Software Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h4>Full-Stack Development</h4>
+                            <p>Proficient in both front-end and back-end technologies for complete web solutions</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Responsive Design</h4>
+                            <p>Creating websites that work seamlessly across all devices and screen sizes</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h4>Innovative Thinking</h4>
+                            <p>Creative approach to problem-solving with focus on modern solutions</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h4>Quick Learner</h4>
+                            <p>Fast adaptability to new technologies and development methodologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">02</span> Featured Projects</h2>
+                <p class="section-subtitle">Academic & Personal Web Development Projects</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="app">Applications</button>
+                <button class="filter-btn" data-filter="other">Other</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="app">
+                    <div class="project-header">
+                        <div class="project-badge">Featured</div>
+                        <div class="project-date">Mar - May 2024</div>
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Bluetooth Controlled Car</h3>
+                    <p class="project-description">Developed an IoT-based remotely controlled vehicle using Bluetooth technology 
+                    for wireless operation with real-time control capabilities.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">IoT</span>
+                        <span class="tech-tag">Bluetooth</span>
+                        <span class="tech-tag">Hardware</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-detail-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-header">
+                        <div class="project-badge highlight">E-commerce</div>
+                        <div class="project-date">Sep - Nov 2024</div>
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Luna Loom - Fashion Website</h3>
+                    <p class="project-description">Full-featured responsive e-commerce platform for fashion retail 
+                    with modern UI/UX design and secure payment integration.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML/CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">UI/UX</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-detail-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-header">
+                        <div class="project-date">Sep - Nov 2024</div>
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Weather App (ASP.NET)</h3>
+                    <p class="project-description">Real-time weather forecasting application built with ASP.NET 
+                    framework integrating multiple weather API services.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">ASP.NET</span>
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">API Integration</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-detail-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="app">
+                    <div class="project-header">
+                        <div class="project-badge">Game Dev</div>
+                        <div class="project-date">Dec 2025</div>
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Algorithm-Based Game</h3>
+                    <p class="project-description">Interactive game development project incorporating complex 
+                    algorithms for game mechanics and AI behavior patterns.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Algorithms</span>
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">Game AI</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-detail-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-header">
+                        <div class="project-badge">Full Stack</div>
+                        <div class="project-date">Nov 2025</div>
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Blood Bank Management</h3>
+                    <p class="project-description">Comprehensive web-based system for blood bank management 
+                    with database integration and real-time inventory tracking.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Database</span>
+                        <span class="tech-tag">Full Stack</span>
+                        <span class="tech-tag">Management System</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-detail-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">03</span> Technical Expertise</h2>
+                <p class="section-subtitle">Web Development & Software Engineering Skills</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-laptop-code"></i>
+                        Web Development
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML/CSS</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">ASP.NET</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Programming Languages
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">C++</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">C Programming</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">WordPress</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Tools & Professional
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Microsoft Office</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Graphic Design</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Project Management</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Chart -->
+            <div class="skills-chart-container">
+                <h3 class="chart-title">Skills Distribution</h3>
+                <div class="skills-chart">
+                    <canvas id="skillsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Courses -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">04</span> Education & Certifications</h2>
+                <p class="section-subtitle">Computer Science Education & Professional Growth</p>
+            </div>
+            
+            <div class="education-timeline">
+                <div class="timeline">
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024 - 2027</div>
+                            <h3>Bachelor of Science in Computer Science</h3>
+                            <p class="institution">Ziauddin University</p>
+                            <p class="timeline-description">Currently pursuing degree focusing on software development, 
+                            web technologies, algorithms, data structures, and database management.</p>
+                            <div class="course-focus">
+                                <span class="focus-tag">Web Development</span>
+                                <span class="focus-tag">Software Engineering</span>
+                                <span class="focus-tag">Data Structures</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2022 - 2023</div>
+                            <h3>Pre-Medical (Intermediate)</h3>
+                            <p class="institution">Metropolis Intermediate College for Girls</p>
+                            <p class="timeline-description">Completed intermediate education with focus on biological sciences, 
+                            developing strong analytical and problem-solving skills.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2020 - 2021</div>
+                            <h3>Matriculation (Biology)</h3>
+                            <p class="institution">Metropolis Education System</p>
+                            <p class="timeline-description">Completed matriculation with biology as major subject, 
+                            establishing foundation in scientific methodology.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certifications-section">
+                    <h3 class="certifications-title">
+                        <i class="fas fa-certificate"></i>
+                        Professional Certifications
+                    </h3>
+                    <div class="certifications-grid">
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fab fa-cuttlefish"></i>
+                            </div>
+                            <h4>C++ Programming</h4>
+                            <p class="cert-org">Simple Learn Skill Up</p>
+                            <div class="cert-date">Nov 2024</div>
+                        </div>
+                        
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fas fa-file-excel"></i>
+                            </div>
+                            <h4>Microsoft Excel</h4>
+                            <p class="cert-org">Great Learning Academy</p>
+                            <div class="cert-date">Jun 2024</div>
+                        </div>
+                        
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fab fa-wordpress"></i>
+                            </div>
+                            <h4>WordPress Development</h4>
+                            <p class="cert-org">Coursera & Great Learning</p>
+                            <div class="cert-date">Apr/Jun 2024</div>
+                        </div>
+                        
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <h4>Graphic Designing</h4>
+                            <p class="cert-org">Coursera</p>
+                            <div class="cert-date">Jun 2024</div>
+                        </div>
+                        
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h4>Project Management</h4>
+                            <p class="cert-org">Alison</p>
+                            <div class="cert-date">Jan 2025/2026</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & References -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">05</span> Contact & References</h2>
+                <p class="section-subtitle">Connect for Web Development Opportunities</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <h3><i class="fas fa-code"></i> Web Development Enquiries</h3>
+                        <p>Interested in web projects or collaboration? Get in touch!</p>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required class="form-input">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required class="form-input">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required class="form-input">
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message..." required class="form-textarea"></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info & References -->
+                <div class="contact-info-container">
+                    <!-- Contact Info -->
+                    <div class="contact-info-card">
+                        <h3><i class="fas fa-info-circle"></i> Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Karachi, Pakistan</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+92 331 3867897</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>duakhurramdk@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/dua-khurram-04273a314/" target="_blank" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="mailto:duakhurramdk@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://github.com" target="_blank" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- References -->
+                    <div class="references-card">
+                        <h3><i class="fas fa-users"></i> Professional References</h3>
+                        <div class="references-slider">
+                            <div class="reference-slide active">
+                                <div class="reference-content">
+                                    <h4>Amir Bashir</h4>
+                                    <p class="reference-position">CFO, Habib Sugar Mills Ltd.</p>
+                                    <div class="reference-contact">
+                                        <i class="fas fa-phone"></i>
+                                        <span>03008272005</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="reference-slide">
+                                <div class="reference-content">
+                                    <h4>Shakil Ahmed</h4>
+                                    <p class="reference-position">G.M Admin & Logistics, Habib Sugar Mills Ltd.</p>
+                                    <div class="reference-contact">
+                                        <i class="fas fa-phone"></i>
+                                        <span>03009251294</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="reference-slide">
+                                <div class="reference-content">
+                                    <h4>Mehboob Lilani</h4>
+                                    <p class="reference-position">Manager Sugar Sales, Habib Sugar Mills Ltd.</p>
+                                    <div class="reference-contact">
+                                        <i class="fas fa-phone"></i>
+                                        <span>03332358751</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">DK</span>
+                    <span class="logo-text">Dua<span class="accent">Khurram</span></span>
+                </div>
+                <p class="footer-description">
+                    Computer Science Student | Web Developer | Passionate about creating innovative digital experiences
+                </p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/dua-khurram-04273a314/" target="_blank" class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:duakhurramdk@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+923313867897" class="social-icon">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Dua Khurram. All Rights Reserved.</p>
+                    <p>Designed with <i class="fas fa-heart"></i> for Professional Portfolio</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <!-- Content will be injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
